@@ -1,0 +1,29 @@
+# --- Build Outputs ---
+*.apk
+*.aar
+*.aab
+*.dex
+*.class
+**/build/
+/build/
+/out/
+.gradle/
+
+# --- IDE / Android Studio ---
+.idea/
+*.iml
+*.iws
+*.ipr
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Secrets & Keys (CRITICAL) ---
+*.jks
+*.keystore
+google-services.json
